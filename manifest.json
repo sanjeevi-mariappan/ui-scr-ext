@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "WebRecorder",
+  "version": "1.0",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png"
+  },
+  "permissions": ["tabs", "activeTab", "storage", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": [
+        "scripts/index.js",
+        "scripts/rrweb.min.js",
+        "scripts/recorder.js",
+        "scripts/polly.js",
+        "scripts/content.js"
+      ],
+      "css": [
+        "styles/rrweb.min.css",
+        "styles/style.css",
+        "styles/overlay.css",
+        "styles/timer.css"
+      ]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

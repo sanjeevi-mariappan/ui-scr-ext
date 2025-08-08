@@ -1,0 +1,31 @@
+#recorder {
+  z-index: 1000;
+  position: fixed;
+  bottom: 20px;
+  left: 45%;
+  display: flex;
+  align-items: center;
+  padding: 0.5em 1.2em;
+  line-height: 1.5em;
+}
+
+#stop {
+  width: 20px;
+  height: 20px;
+  background-color: #ff5c5c;
+  border-radius: 3px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+#timer-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #2c2c2c;
+  color: white;
+  padding: 10px;
+  width: 100px;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+}
